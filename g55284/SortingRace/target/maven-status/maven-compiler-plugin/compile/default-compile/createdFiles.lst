@@ -1,0 +1,13 @@
+model\UsedThread.class
+model\Observable.class
+model\ThreadsRunner.class
+model\BubbleSort.class
+model\ArrayGenerator.class
+viewFx\MainApp.class
+viewFx\FxmlController$1.class
+model\MergeSort.class
+model\Informations.class
+controller\ModelController.class
+viewFx\StartButtonFx.class
+viewFx\FxmlController.class
+viewFx\Observer.class
