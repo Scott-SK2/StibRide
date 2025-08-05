@@ -1,6 +1,6 @@
 ```markdown
 
-# 🚇 STIBRide
+# STIBRide
 
 **STIBRide** est une application JavaFX permettant de rechercher le chemin le plus court entre deux stations du réseau de la STIB (Bruxelles), et de gérer des trajets favoris.
 
